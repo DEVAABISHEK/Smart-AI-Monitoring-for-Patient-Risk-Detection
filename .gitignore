@@ -1,0 +1,9 @@
+﻿__pycache__/
+*.py[cod]
+venv/
+.env
+*.pt
+*.onnx
+*.engine
+*.log
+.DS_Store
